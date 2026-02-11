@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Monthly Summary</title>
+</head>
+<body style="font-family: Arial;">
+
+
+<h2>Monthly Account Summary</h2>
+
+
+<table border="1" cellpadding="8" cellspacing="0">
+    <tr><td><b>Account Name</b></td><td th:text="${data.accountName}"></td></tr>
+    <tr><td><b>Account Number</b></td><td th:text="${data.accountNumber}"></td></tr>
+    <tr><td><b>Total Trades</b></td><td th:text="${data.totalTrades}"></td></tr>
+    <tr><td><b>Total P/L</b></td><td th:text="${data.totalProfitLoss}"></td></tr>
+    <tr><td><b>Total Deposits</b></td><td th:text="${data.totalDeposits}"></td></tr>
+    <tr><td><b>Total Withdrawals</b></td><td th:text="${data.totalWithdrawals}"></td></tr>
+    <tr><td><b>Net Balance</b></td><td th:text="${data.netBalance}"></td></tr>
+</table>
+
+
+</body>
+</html>

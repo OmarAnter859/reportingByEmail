@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Daily Account Report</h2>
+<table border="1" cellpadding="8">
+    <tr><th>Client</th><td th:text="${report.clientName}"></td></tr>
+    <tr><th>Account</th><td th:text="${report.accountNumber}"></td></tr>
+    <tr><th>Balance</th><td th:text="${report.balance}"></td></tr>
+    <tr><th>Equity</th><td th:text="${report.equity}"></td></tr>
+    <tr><th>Deposit</th><td th:text="${report.deposit}"></td></tr>
+    <tr><th>Withdrawal</th><td th:text="${report.withdrawal}"></td></tr>
+    <tr><th>Profit</th><td th:text="${report.profit}"></td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Monthly Summary</h2>
+<table border="1" cellpadding="8">
+    <tr><th>Client</th><td th:text="${summary.clientName}"></td></tr>
+    <tr><th>Total Trades</th><td th:text="${summary.totalTrades}"></td></tr>
+    <tr><th>Total Deposit</th><td th:text="${summary.totalDeposit}"></td></tr>
+    <tr><th>Total Withdrawal</th><td th:text="${summary.totalWithdrawal}"></td></tr>
+    <tr><th>Net Profit</th><td th:text="${summary.netProfit}"></td></tr>
+</table>
+</body>
+</html>
