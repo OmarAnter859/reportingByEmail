@@ -6,9 +6,7 @@
 </head>
 <body style="font-family: Arial;">
 
-
 <h2>Monthly Account Summary</h2>
-
 
 <table border="1" cellpadding="8" cellspacing="0">
     <tr><td><b>Account Name</b></td><td th:text="${data.accountName}"></td></tr>
@@ -20,6 +18,12 @@
     <tr><td><b>Net Balance</b></td><td th:text="${data.netBalance}"></td></tr>
 </table>
 
+<!-- ⭐ Tracking Pixel - Correct Thymeleaf syntax -->
+<img th:src="${baseUrl + '/api/test/track/email-open/' + emailId}"
+     width="1"
+     height="1"
+     style="display:none;"
+     alt="">
 
 </body>
 </html>
